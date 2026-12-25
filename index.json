@@ -1,24 +1,24 @@
 {
   "algorithm": "aes-256-gcm",
-  "digest": "4e793310780b9bd92773ddcf0fc73a6c9bd9a0dd5bf86e20c8d6a7258e5a4fee",
-  "generatedAt": "2026-12-24T22:59:20Z",
+  "digest": "cc1bd6aa42e931fce33a7728c6ecbb81e60623ee757da477eb81c2c00da19200",
+  "generatedAt": "2026-12-25T06:04:21Z",
   "sources": {
     "2048ai": {
       "count": 141,
       "file": "sources/2048ai.json.enc",
-      "sha256": "af59b83e4deb4d7e09cd7edbef9f1201b66987dcde275dd293157c4e48d14d18",
+      "sha256": "cf8cf28285b6dae1a2fc9a990f700045ff382e9007c9f29302743871e67f81bf",
       "shard": "catalog-s1"
     },
     "51duanju": {
-      "count": 181,
+      "count": 182,
       "file": "sources/51duanju.json.enc",
-      "sha256": "0d90cbf0e0b606fc5b2da2dd66846c44ac81e050754340c1b672e31ddb587eb7",
+      "sha256": "7c33956a4f7c21f25b665a0dc7a610afd275f61c0b4bfd3fc2a008f35c76cda9",
       "shard": "catalog-s1"
     },
     "91dj": {
-      "count": 177,
+      "count": 180,
       "file": "sources/91dj.json.enc",
-      "sha256": "1c45308079242fe1bace0086b36a7fb9efdb519024c85f444d55984753c484b3",
+      "sha256": "f1d369abdb997253c15e54237c9f810a45bb48fae9aea50be3edb5c13021f4e9",
       "shard": "catalog-s1"
     },
     "cloudfront": {
@@ -28,15 +28,15 @@
       "shard": "catalog-s1"
     },
     "hema": {
-      "count": 197,
+      "count": 211,
       "file": "sources/hema.json.enc",
-      "sha256": "ea6070998c5de3335a99b45c26ee583db574b638705bcf345894da45e0a612ce",
+      "sha256": "0415b17b756c33f99065442b587e70e50ea65894b7e6e84eb12ae81f4bba1701",
       "shard": "catalog-s1"
     },
     "hongguo": {
-      "count": 1904,
+      "count": 2053,
       "file": "sources/hongguo.json.enc",
-      "sha256": "219b25ab0f37952fd0a6e9cc9f334f6fd2f9788c192ba4e59884d80b28140a00",
+      "sha256": "94df0066709cab3de3a65ba58be0295ce18ec24577325ff329981cf8ed3feb60",
       "shard": "catalog-s1"
     },
     "huaguo": {
@@ -49,19 +49,19 @@
     "huangdou": {
       "count": 101,
       "file": "sources/huangdou.json.enc",
-      "sha256": "eb45c4689e314a8be41b9511798273759fb21cf3fd944528ceb844e1a172f064",
+      "sha256": "bc383319af60809aca0e3ae4ed6db290fd74b208842407fe491a21d2a130e395",
       "shard": "catalog-s1"
     },
     "huangguo-video": {
-      "count": 414,
+      "count": 424,
       "file": "sources/huangguo-video.json.enc",
-      "sha256": "479d541d5fbf5ae9736bd0f7c7584c056f3b2599dab589be2decc7650ebbb572",
+      "sha256": "c02206e6b6523ec19c19bcecb8677ff3f0ab49958756972c1d0497670de06d76",
       "shard": "catalog-s1"
     },
     "huangguoai": {
       "count": 149,
       "file": "sources/huangguoai.json.enc",
-      "sha256": "5b9b43600a2a98bb57ad11cb35a72312cbed824021eb0eb23eee621bf72c2a04",
+      "sha256": "75954fe221228dda843d133990cc900315549c33e5f93ca4491a73c5c360f5d3",
       "shard": "catalog-s1"
     },
     "huangju": {
@@ -77,27 +77,27 @@
       "shard": "catalog-s1"
     },
     "mxdm": {
-      "count": 122,
+      "count": 123,
       "file": "sources/mxdm.json.enc",
-      "sha256": "d6c2851f97978d04a58115d9bc8f9352d8e059397b8e826b68ec2686cf807faf",
+      "sha256": "8682fe30a3e4dc8def4d4dabf58ae236ddc863667193d50e67a08ba04a913031",
       "shard": "catalog-s1"
     },
     "relang": {
       "count": 147,
       "file": "sources/relang.json.enc",
-      "sha256": "be488ed4fc6788ad8a1ee6209ef345350d918c502209d60a5fec7fb91ace92b8",
+      "sha256": "ec16c10d0d01c721d980827dcd3744d62e9ab4ea5192424d51ef42e982a42b30",
       "shard": "catalog-s1"
     },
     "sorani": {
       "count": 73,
       "file": "sources/sorani.json.enc",
-      "sha256": "484fd0f70496fb5e9fe0301fa5b5178d6c30cf468d1f2f95b7a40097d5a1cf44",
+      "sha256": "489561772603c0bc62c4b1762c143061bf0bf96d62f8878428b7c4d2b92fbcfb",
       "shard": "catalog-s1"
     },
     "yeguo": {
-      "count": 260,
+      "count": 263,
       "file": "sources/yeguo.json.enc",
-      "sha256": "bd006f5c19557de86f6a3520fa527f3acad32ff49db7154a11ccca7477769482",
+      "sha256": "819a5a949c9a65dc705c2986ec7bb28752166eb0c25948aae3caa96b9ad4f9a7",
       "shard": "catalog-s1"
     }
   },
