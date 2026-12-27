@@ -1,12 +1,12 @@
 {
   "algorithm": "aes-256-gcm",
-  "digest": "1e7de1451e12dd95f09d887fc99ef05eb16a9fffdfbe73324f1ac2c49bed5514",
-  "generatedAt": "2026-12-26T21:53:55Z",
+  "digest": "38ce608c91ccb25a959a66e4d65e5de2260c5309dcc938fd6f39181ab867a3ca",
+  "generatedAt": "2026-12-27T05:49:56Z",
   "sources": {
     "2048ai": {
       "count": 213,
       "file": "sources/2048ai.json.enc",
-      "sha256": "c5bf4fabeef32e855f51a8a9cd28b3231e51fba88e5089b5182b8b1c4f811181",
+      "sha256": "a4674bae9eb6b20703b885b9018fbaa648b135777a83f1463ec86d9171316d64",
       "shard": "catalog-s1"
     },
     "51duanju": {
@@ -18,7 +18,7 @@
     "91dj": {
       "count": 213,
       "file": "sources/91dj.json.enc",
-      "sha256": "1e07ca53179b393d47d84bf7c8152b9983220a28d3d2121073faaeab57928c7a",
+      "sha256": "47849605aa299c0315431260a88ae3f086ccd43e20fa2df5ba74ceed3037f7ac",
       "shard": "catalog-s1"
     },
     "cloudfront": {
@@ -28,15 +28,15 @@
       "shard": "catalog-s1"
     },
     "hema": {
-      "count": 254,
+      "count": 259,
       "file": "sources/hema.json.enc",
-      "sha256": "2448bcc0afbcbd074f68a257ec4e5e1e36b16d2eac321776f8d37a357f2e3f0c",
+      "sha256": "8aa3f53963b02678b3649faca4fda296de4370f7f9b9b2828dd8d4625f615595",
       "shard": "catalog-s1"
     },
     "hongguo": {
-      "count": 2635,
+      "count": 2755,
       "file": "sources/hongguo.json.enc",
-      "sha256": "a153836681136b194c835f8a2fe277b64fc5ac9ca0006978bbde66fbde51bc63",
+      "sha256": "0153191ed1de84ea6f6e4d20f09e0ee36a8ad0c8e9d585707afefe919a6233ee",
       "shard": "catalog-s1"
     },
     "huaguo": {
@@ -49,19 +49,19 @@
     "huangdou": {
       "count": 110,
       "file": "sources/huangdou.json.enc",
-      "sha256": "68d6a2645ac33e656a8f65fa4de43ec81f65779d45c232a5268673c28535298a",
+      "sha256": "8c4fcb9bf08951e2355b1a9679cdb70a7814da9e3b81ab815d69cb16055cbc4d",
       "shard": "catalog-s1"
     },
     "huangguo-video": {
-      "count": 538,
+      "count": 557,
       "file": "sources/huangguo-video.json.enc",
-      "sha256": "dcbf175a05243a389fbe878a316c3f337cd57a591f9d0afc881611921225998b",
+      "sha256": "d35fc2c6528198609510afcc455261a4c83b4ac533f76e8303741ff107c0f14d",
       "shard": "catalog-s1"
     },
     "huangguoai": {
       "count": 149,
       "file": "sources/huangguoai.json.enc",
-      "sha256": "247466016508eeb257e9c8bba69ff9e1eae6339d19b488e975371ed61591f873",
+      "sha256": "2503f6fe6a56a2ee8d23070f67ec8e6f09d4f4c83fd5d868359f4b6446e17b16",
       "shard": "catalog-s1"
     },
     "huangju": {
@@ -79,13 +79,13 @@
     "mxdm": {
       "count": 124,
       "file": "sources/mxdm.json.enc",
-      "sha256": "abbfe22938dd5b14b0393b96dd31e343a4eb25fd69377f5775c3b4d22f1c11e7",
+      "sha256": "8f5930fa6a8a253beaab0d83f28db313e7d24e3faea722f53c1a86b81bb9c8c0",
       "shard": "catalog-s1"
     },
     "relang": {
       "count": 176,
       "file": "sources/relang.json.enc",
-      "sha256": "3904389003880fb28a870c4668340126080d11852b6d95b3ae71e6480942ef6f",
+      "sha256": "be43c828a984d782b9457b70d6993118521ccd4247774366b034ca85abdd86d5",
       "shard": "catalog-s1"
     },
     "sorani": {
@@ -95,9 +95,9 @@
       "shard": "catalog-s1"
     },
     "yeguo": {
-      "count": 321,
+      "count": 324,
       "file": "sources/yeguo.json.enc",
-      "sha256": "052162a7a0499d6734f5922556a70be007a7d799788166b34b63833617857532",
+      "sha256": "3a2efab970ff31a2d835ff4c624dd25436c383498b7f73050c498dcc252bcf9a",
       "shard": "catalog-s1"
     }
   },
