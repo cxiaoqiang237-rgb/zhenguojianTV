@@ -1,42 +1,42 @@
 {
   "algorithm": "aes-256-gcm",
-  "digest": "ad2fb6de65c888840c3175dc37c66d7bbd69f91ee3bb09d9bba2ed5bce656d4c",
-  "generatedAt": "2026-12-29T07:12:10Z",
+  "digest": "c7ae19bdf4492cf7d8943ed748b33afcc7fe41b32db72eaf7c91fb1d9231df11",
+  "generatedAt": "2026-12-29T20:00:55Z",
   "sources": {
     "2048ai": {
       "count": 213,
       "file": "sources/2048ai.json.enc",
-      "sha256": "b86bcefba7775df048a81d4f23ec8dc9012b8d31e1154bdc5795d732bfa2a58f",
+      "sha256": "fa621d7dd54599cc7ac1f302dfb815648cabd4b6183fcc28515be5dac14949a5",
       "shard": "catalog-s1"
     },
     "51duanju": {
-      "count": 239,
+      "count": 247,
       "file": "sources/51duanju.json.enc",
-      "sha256": "4fdfcbad4dae1adc2f616b540deba1ecc89c741de8638b5d00245ef1c84e9bec",
+      "sha256": "bef8259457be8a32f88968b4800ffb61bbd732980c524d2b69b05753e8e6e224",
       "shard": "catalog-s1"
     },
     "91dj": {
-      "count": 250,
+      "count": 272,
       "file": "sources/91dj.json.enc",
-      "sha256": "01fca38189f008340eff90389f373caff377128ad907fb336571e3de0305e3c7",
+      "sha256": "e7af3dc0fdee34e40ebf744b8badf30af6f9c5ef259fb5e39a9d7d69c811263d",
       "shard": "catalog-s1"
     },
     "cloudfront": {
-      "count": 428,
+      "count": 431,
       "file": "sources/cloudfront.json.enc",
-      "sha256": "1665a847fc8f778ef09527e5d4d6069fbec6f5b65c2c3bd3a30c1c8444fce880",
+      "sha256": "32b0e84d559733c84f1259bc25523adeae71d0a58f6234e6e3f4ccd2b21e6c70",
       "shard": "catalog-s1"
     },
     "hema": {
-      "count": 314,
+      "count": 338,
       "file": "sources/hema.json.enc",
-      "sha256": "c332de0df034ecb00881c8e10cf7e1e41949c1f4847a68cc5f2e0f5f30af5887",
+      "sha256": "f750fc5700679f15e8b6b581b7afd22b5ac51af150001c120d9afa4e33454d4a",
       "shard": "catalog-s1"
     },
     "hongguo": {
-      "count": 3353,
+      "count": 3494,
       "file": "sources/hongguo.json.enc",
-      "sha256": "9d45335a421b204916f104c8fe8b787afd1ea3bb83c2458dacd47e52c7f14f96",
+      "sha256": "f90871b1e25e9eb91a7ffb15e0a95996a809072fe6e490aa93068210ffe780e5",
       "shard": "catalog-s1"
     },
     "huaguo": {
@@ -47,21 +47,21 @@
       "truncated": false
     },
     "huangdou": {
-      "count": 125,
+      "count": 126,
       "file": "sources/huangdou.json.enc",
-      "sha256": "301cabb8f39d63bfcc74f8d10ad6f74ed9339aa2d12881f84b443aefd12b1478",
+      "sha256": "8ad184f808020f5c81e7b30cd9d91e054f2636aca7bf9b28b6a717ccd7d88138",
       "shard": "catalog-s1"
     },
     "huangguo-video": {
-      "count": 615,
+      "count": 640,
       "file": "sources/huangguo-video.json.enc",
-      "sha256": "2616fed14cb064df4ae9f599d2d6cc8b7a7930aa4b66f97971ea9b1bea381717",
+      "sha256": "99ac42b1ed6afe28d02b48cc40f3d4e41f7dd248a112e725cc1ea71c435eef3e",
       "shard": "catalog-s1"
     },
     "huangguoai": {
       "count": 151,
       "file": "sources/huangguoai.json.enc",
-      "sha256": "42d7b7f9b505a5b44f7f3ae87da30095f84ca8f701b338be8e098db4918b69b1",
+      "sha256": "47136a402a44afbf0d074586e63a85201ee540178b421756ded20fc1aba5e096",
       "shard": "catalog-s1"
     },
     "huangju": {
@@ -77,15 +77,15 @@
       "shard": "catalog-s1"
     },
     "mxdm": {
-      "count": 127,
+      "count": 128,
       "file": "sources/mxdm.json.enc",
-      "sha256": "8fa408a370931b7bc6e873e0746d80da4cc3084d9a7195db3fdfa2b74451a644",
+      "sha256": "51b367f496e34334f21b7aeeb15aaa44ac602c8debf34003719211fb5e320f3e",
       "shard": "catalog-s1"
     },
     "relang": {
-      "count": 199,
+      "count": 209,
       "file": "sources/relang.json.enc",
-      "sha256": "97b2a1aabf4553a3717ef0b41e7575e03c3916759f1789f705f72643311158e2",
+      "sha256": "26da7fa407a68e246624f608abeb2a02de0d340b61d8d0ab24973e6e35f4e841",
       "shard": "catalog-s1"
     },
     "sorani": {
@@ -95,9 +95,9 @@
       "shard": "catalog-s1"
     },
     "yeguo": {
-      "count": 380,
+      "count": 392,
       "file": "sources/yeguo.json.enc",
-      "sha256": "3d3ef1bdc144789d9adc2d88ff33a047cbc833c4eca52636683facc90acd3458",
+      "sha256": "5f2c13191ece2575d727fad9952f1525dee2950b01105f3e02a22268d50fd9e4",
       "shard": "catalog-s1"
     }
   },
